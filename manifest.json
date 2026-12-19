@@ -1,10 +1,10 @@
 {
-  "sjz_version": "5.2.4",
-  "sjz_zip_url": "https://github.com/1586453182/sjz-releases/releases/download/v5.2.4/sjz-upgrade-5.2.4.sjze",
-  "sjz_zip_api_url": "https://api.github.com/repos/1586453182/sjz-releases/releases/assets/905622826",
-  "sjz_zip_sha256": "509c6946120baef3d1760db0330fc03e791e95555eefac71095abc9b8b7d66f6",
-  "sjz_plain_zip_sha256": "0ea16a111584c6fb21e9485f7229f1575af77e537228bb7a23267d2c9a1234e7",
-  "sjz_zip_size": 25871612,
+  "sjz_version": "5.2.5",
+  "sjz_zip_url": "https://github.com/1586453182/sjz-releases/releases/download/v5.2.5/sjz-upgrade-5.2.5.sjze",
+  "sjz_zip_api_url": "https://api.github.com/repos/1586453182/sjz-releases/releases/assets/905780028",
+  "sjz_zip_sha256": "fad6835c5bafa1c8402b4d6c51c51e1b8b8cf26309e3777beb357f1abf300955",
+  "sjz_plain_zip_sha256": "18d98dc43f4a551a1723e9dfd7c24f22dbaadb5ea817cc014a22474850493211",
+  "sjz_zip_size": 25878497,
   "sjz_zip_encryption": "AES-256-GCM",
   "sjz_key_id": "c24b1fb6a843",
   "build_version": "1.101.37119.18",
@@ -12,5 +12,5 @@
   "client_build_version": "1.101.37119.18",
   "client_res_version": "1.101.37119.22",
   "steam_buildid": "27460841",
-  "updated_at": "2026-12-19T11:08:39Z"
+  "updated_at": "2026-12-19T11:56:20Z"
 }
